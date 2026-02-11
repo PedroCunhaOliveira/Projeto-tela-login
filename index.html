@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-box">
+  <h2>Login</h2>
+
+  <input type="email" placeholder="Email">
+
+  <div class="password-field">
+    <input type="password" id="senhaLogin" placeholder="Senha">
+    <span class="toggle" data-target="senhaLogin">👁</span>
+  </div>
+
+  <button class="login-btn">Entrar</button>
+  <button class="create-btn" id="openModal">Criar conta</button>
+</div>
+
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+
+    <span class="close" id="closeModal">✖</span>
+    <h3>Criar Conta</h3>
+
+    <input type="email" id="newEmail" placeholder="Email (@gmail.com)">
+
+    <div class="password-field">
+      <input type="password" id="newSenha" placeholder="Senha forte">
+      <span class="toggle" data-target="newSenha">👁</span>
+    </div>
+
+    <!-- ⭐ MENSAGEM DE ERRO AQUI -->
+    <small id="senhaErro" class="erro"></small>
+
+    <select id="idadeSelect">
+      <option value="">Selecione sua idade</option>
+    </select>
+
+    <button id="createAccount">Cadastrar</button>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
